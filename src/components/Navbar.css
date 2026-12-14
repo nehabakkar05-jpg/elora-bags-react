@@ -1,0 +1,189 @@
+
+/* =================================
+   ÉLORA LUXURY NAVBAR
+   MIDNIGHT PLUM THEME
+================================= */
+
+.elora-navbar {
+    width: 100%;
+    min-height: 92px;
+    padding: 12px 4%;
+    background: #30212E !important;
+    border-bottom: 1px solid rgba(185, 154, 131, 0.25);
+    position: relative;
+    z-index: 1000;
+  }
+  
+  /* BRAND */
+  
+  .elora-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    margin-right: 30px;
+  }
+  
+  .brand-symbol {
+    width: 49px;
+    height: 49px;
+    border: 1px solid #B99A83;
+    color: #B99A83;
+    display: grid;
+    place-items: center;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-style: italic;
+    transition: 0.35s ease;
+  }
+  
+  .elora-brand:hover .brand-symbol {
+    background: #B99A83;
+    color: #30212E;
+    transform: rotate(-8deg);
+  }
+  
+  .brand-name h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #F2EAE2;
+    margin: 0;
+  }
+  
+  .brand-name span {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 2.5px;
+    color: #B99A83;
+    margin-top: 4px;
+  }
+  
+  /* NAVIGATION */
+  
+  .elora-navbar .navbar-nav {
+    align-items: center;
+    gap: 17px;
+  }
+  
+  .elora-navbar .nav-link {
+    color: #E7DCE2 !important;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 12px 13px !important;
+    position: relative;
+    transition: 0.3s ease;
+  }
+  
+  .elora-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: 5px;
+    left: 13px;
+    background: #B99A83;
+    transition: width 0.3s ease;
+  }
+  
+  .elora-navbar .nav-link:hover {
+    color: #B99A83 !important;
+  }
+  
+  .elora-navbar .nav-link:hover::after {
+    width: calc(100% - 26px);
+  }
+  
+  /* CONTACT BUTTON */
+  
+  .navbar-contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px 20px;
+    border: 1px solid #B99A83;
+    color: #E9D8CE;
+    text-decoration: none;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    transition: 0.35s ease;
+  }
+  
+  .navbar-contact-btn span {
+    font-size: 17px;
+  }
+  
+  .navbar-contact-btn:hover {
+    background: #B99A83;
+    color: #30212E;
+  }
+  
+  /* MOBILE TOGGLER */
+  
+  .elora-toggler {
+    border: 1px solid #B99A83 !important;
+    padding: 9px 11px;
+    border-radius: 3px;
+    box-shadow: none !important;
+  }
+  
+  .elora-toggler .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+  }
+  
+  /* RESPONSIVE */
+  
+  @media (max-width: 991px) {
+  
+    .elora-navbar {
+      padding: 14px 5%;
+    }
+  
+    .elora-navbar .navbar-collapse {
+      background: #3B2A38;
+      padding: 22px;
+      margin-top: 15px;
+      border: 1px solid rgba(185,154,131,0.25);
+    }
+  
+    .elora-navbar .navbar-nav {
+      align-items: flex-start;
+      gap: 5px;
+    }
+  
+    .elora-navbar .nav-link {
+      padding: 13px 8px !important;
+    }
+  
+    .elora-navbar .nav-link::after {
+      left: 8px;
+    }
+  
+    .navbar-contact-btn {
+      margin-top: 12px;
+    }
+  
+  }
+  
+  @media (max-width: 480px) {
+  
+    .brand-symbol {
+      width: 42px;
+      height: 42px;
+      font-size: 25px;
+    }
+  
+    .brand-name h2 {
+      font-size: 21px;
+    }
+  
+    .brand-name span {
+      font-size: 7px;
+      letter-spacing: 1.5px;
+    }
+  
+  }
+  

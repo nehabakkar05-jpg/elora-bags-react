@@ -1,0 +1,87 @@
+
+/* =================================
+   ÉLORA - GLOBAL APP LAYOUT
+================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: #F2EAE2;
+  font-family: "DM Sans", sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  width: 100%;
+  flex: 1;
+}
+
+/* Remove default link styling */
+
+a {
+  text-decoration: none;
+}
+
+/* Images */
+
+img {
+  max-width: 100%;
+}
+
+/* 404 PAGE */
+
+.not-found {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: #F2EAE2;
+  color: #30212E;
+}
+
+.not-found h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.not-found p {
+  color: #68445D;
+  font-size: 15px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .not-found h1 {
+    font-size: 30px;
+  }
+}

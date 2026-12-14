@@ -1,0 +1,626 @@
+
+/* =========================================
+   ÉLORA ABOUT PAGE
+   PREMIUM MIDNIGHT PLUM THEME
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  --plum: #30212E;
+  --mauve: #68445D;
+  --gold: #B99A83;
+  --ivory: #F2EAE2;
+  --beige: #D7C3B2;
+  --soft: #E9DCD0;
+  --muted: #BFAEB8;
+}
+
+/* GLOBAL ABOUT PAGE */
+
+.about-hero,
+.about-story,
+.about-philosophy,
+.about-values,
+.about-quote,
+.about-contact {
+  width: 100%;
+  font-family: 'DM Sans', sans-serif;
+  position: relative;
+  isolation: isolate;
+}
+
+.about-hero h1,
+.about-story h2,
+.about-philosophy h2,
+.values-heading h2,
+.about-quote h2,
+.about-contact h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* =========================================
+   HERO SECTION - DARK PLUM
+========================================= */
+
+.about-hero {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(185,154,131,0.17), transparent 30%),
+    linear-gradient(120deg, #241923, #30212E 55%, #503449);
+  min-height: 620px;
+  padding: 85px 9%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+  overflow: hidden;
+}
+
+.about-hero-content {
+  animation: aboutSlideUp 1s ease;
+}
+
+.about-hero .eyebrow,
+.about-story .eyebrow,
+.about-philosophy .eyebrow,
+.values-heading .eyebrow,
+.about-contact .eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.about-hero h1 {
+  color: var(--ivory);
+  font-size: clamp(42px, 5vw, 67px);
+  line-height: 1.2;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.about-hero h1 span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.about-hero-content p {
+  color: #D4C4CE;
+  max-width: 430px;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 32px;
+}
+
+.about-hero-btn,
+.story-link,
+.about-contact-btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--plum);
+  padding: 16px 25px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  border: 1px solid var(--gold);
+  transition: all 0.4s ease;
+}
+
+.about-hero-btn:hover,
+.story-link:hover,
+.about-contact-btn:hover {
+  background: transparent;
+  color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.about-hero-image {
+  height: 460px;
+  position: relative;
+  animation: aboutFade 1.2s ease;
+}
+
+.about-hero-image::before {
+  content: "";
+  position: absolute;
+  inset: -14px 14px 14px -14px;
+  border: 1px solid rgba(185,154,131,0.6);
+  z-index: -1;
+}
+
+.about-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+}
+
+/* =========================================
+   OUR STORY - BEIGE
+========================================= */
+
+.about-story {
+  background: linear-gradient(135deg, #D7C3B2, #EDE1D7 55%, #D4BDAA);
+  padding: 115px 9%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.story-image {
+  height: 540px;
+  position: relative;
+}
+
+.story-image::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  right: 15px;
+  bottom: 15px;
+  border: 1px solid rgba(48,33,46,0.35);
+  z-index: 0;
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 20px 45px rgba(48,33,46,0.16);
+}
+
+.story-image-label {
+  position: absolute;
+  bottom: 25px;
+  left: -30px;
+  background: var(--plum);
+  color: var(--ivory);
+  padding: 27px 32px;
+  z-index: 2;
+  box-shadow: 0 12px 30px rgba(48,33,46,0.2);
+}
+
+.story-image-label span {
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.story-image-label h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 10px 0 0;
+}
+
+.story-content .eyebrow {
+  color: #795A6D;
+}
+
+.story-content h2 {
+  color: var(--plum);
+  font-size: clamp(36px, 4vw, 49px);
+  line-height: 1.3;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.story-content h2 span {
+  color: var(--mauve);
+  font-style: italic;
+}
+
+.story-content p {
+  color: #665761;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+.story-link {
+  margin-top: 12px;
+  background: var(--plum);
+  color: var(--ivory);
+  border-color: var(--plum);
+}
+
+.story-link:hover {
+  background: var(--mauve);
+  border-color: var(--mauve);
+  color: white;
+}
+
+/* =========================================
+   PHILOSOPHY - DEEP MAUVE
+========================================= */
+
+.about-philosophy {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(185,154,131,0.18), transparent 45%),
+    linear-gradient(135deg, #503449, #68445D, #392638);
+  color: var(--ivory);
+  text-align: center;
+  padding: 115px 20px;
+}
+
+.about-philosophy h2 {
+  font-size: clamp(38px, 4vw, 55px);
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: 22px;
+}
+
+.about-philosophy h2 span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.about-philosophy > p {
+  color: #E2D3DD;
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+.philosophy-divider {
+  width: 75px;
+  height: 2px;
+  background: var(--gold);
+  margin: 38px auto;
+}
+
+.about-philosophy h3 {
+  color: #E5C9B5;
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* =========================================
+   VALUES - LIGHT CHAMPAGNE
+========================================= */
+
+.about-values {
+  background: linear-gradient(135deg, #F2EAE2, #E8D9CE);
+  padding: 110px 9%;
+}
+
+.values-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.values-heading .eyebrow {
+  color: var(--mauve);
+}
+
+.values-heading h2 {
+  color: var(--plum);
+  font-size: clamp(35px, 4vw, 49px);
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.values-heading h2 span {
+  color: var(--mauve);
+  font-style: italic;
+}
+
+.values-heading p {
+  color: #806E78;
+  font-size: 14px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.value-card {
+  background: linear-gradient(145deg, #FFFFFF, #EDE2D9);
+  text-align: center;
+  padding: 48px 28px;
+  border: 1px solid rgba(185,154,131,0.5);
+  box-shadow: 0 12px 35px rgba(48,33,46,0.06);
+  transition: all 0.45s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.value-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--mauve), var(--gold));
+}
+
+.value-card:hover {
+  transform: translateY(-12px);
+  background: linear-gradient(145deg, #30212E, #503449);
+  box-shadow: 0 22px 45px rgba(48,33,46,0.2);
+}
+
+.value-icon {
+  width: 68px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  color: var(--mauve);
+  font-size: 29px;
+  margin: 0 auto 25px;
+  transition: all 0.4s ease;
+}
+
+.value-card h3 {
+  color: var(--plum);
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  margin-bottom: 15px;
+  transition: 0.4s;
+}
+
+.value-card p {
+  color: #81737B;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0;
+  transition: 0.4s;
+}
+
+.value-card:hover h3,
+.value-card:hover p {
+  color: var(--ivory);
+}
+
+.value-card:hover .value-icon {
+  background: var(--gold);
+  color: var(--plum);
+}
+
+/* =========================================
+   QUOTE - DARK PLUM
+========================================= */
+
+.about-quote {
+  background:
+    radial-gradient(ellipse at center, #503449, #30212E 75%);
+  text-align: center;
+  padding: 110px 20px;
+  overflow: hidden;
+}
+
+.about-quote-mark {
+  display: block;
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 90px;
+  height: 65px;
+}
+
+.about-quote h2 {
+  color: var(--ivory);
+  font-size: clamp(37px, 4vw, 55px);
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 20px 0;
+}
+
+.about-quote h2 span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.about-quote p {
+  color: #D4BDAA;
+  font-size: 10px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  margin-top: 28px;
+}
+
+/* =========================================
+   CONTACT - MAUVE GRADIENT
+========================================= */
+
+.about-contact {
+  background:
+    radial-gradient(circle at 90% 50%, rgba(215,195,178,0.18), transparent 30%),
+    linear-gradient(120deg, #68445D, #503449);
+  color: var(--ivory);
+  padding: 95px 10%;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-contact h2 {
+  font-size: clamp(38px, 4vw, 55px);
+  line-height: 1.3;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.about-contact h2 span {
+  color: #E2C7B0;
+  font-style: italic;
+}
+
+.about-contact p {
+  color: #E5D6DF;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+  max-width: 450px;
+}
+
+.about-contact-btn {
+  background: var(--ivory);
+  color: var(--plum);
+  border-color: var(--ivory);
+}
+
+.about-contact-btn:hover {
+  background: var(--gold);
+  color: var(--plum);
+  border-color: var(--gold);
+}
+
+.about-contact-symbol {
+  position: absolute;
+  right: 10%;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Playfair Display', serif;
+  font-size: 260px;
+  font-weight: 700;
+  color: rgba(242,234,226,0.08);
+  pointer-events: none;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes aboutSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aboutFade {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 992px) {
+  .about-hero,
+  .about-story {
+    padding: 75px 6%;
+    gap: 40px;
+  }
+
+  .story-image {
+    height: 450px;
+  }
+
+  .about-values {
+    padding: 85px 6%;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero,
+  .about-story {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero {
+    padding: 65px 7%;
+  }
+
+  .about-hero-image {
+    height: 400px;
+  }
+
+  .about-story {
+    padding: 80px 7%;
+  }
+
+  .story-image {
+    height: 420px;
+    margin-left: 15px;
+  }
+
+  .story-image-label {
+    left: -15px;
+  }
+
+  .about-philosophy,
+  .about-quote {
+    padding: 80px 20px;
+  }
+
+  .about-values {
+    padding: 80px 7%;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .about-contact {
+    padding: 75px 8%;
+  }
+
+  .about-contact-symbol {
+    font-size: 150px;
+    right: 3%;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero h1 {
+    font-size: 40px;
+  }
+
+  .about-hero-image {
+    height: 330px;
+  }
+
+  .story-image {
+    height: 340px;
+  }
+
+  .story-content h2 {
+    font-size: 35px;
+  }
+
+  .about-philosophy h3 {
+    font-size: 18px;
+  }
+
+  .value-card {
+    padding: 38px 22px;
+  }
+
+  .about-contact h2 {
+    font-size: 36px;
+  }
+
+  .about-contact-symbol {
+    font-size: 110px;
+  }
+}

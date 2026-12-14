@@ -1,0 +1,486 @@
+
+/* =====================================
+   ÉLORA - PREMIUM GALLERY PAGE
+   MIDNIGHT PLUM + LUXURY EDITORIAL
+===================================== */
+
+.gallery-page {
+    width: 100%;
+    overflow: hidden;
+    background: #F2EAE2;
+  }
+  
+  /* HERO */
+  .gallery-hero {
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #30212E, #68445D);
+    color: #F2EAE2;
+    position: relative;
+  }
+  
+  .gallery-hero-content {
+    animation: galleryFadeUp 1s ease both;
+  }
+  
+  .gallery-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+  }
+  
+  .gallery-hero p {
+    color: #D7C3B2;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+  
+  /* INTRO */
+  .gallery-intro {
+    padding: 75px 20px;
+    text-align: center;
+    background: linear-gradient(120deg, #D7C3B2, #E9DCD0);
+  }
+  
+  .gallery-intro h2 {
+    font-family: 'Playfair Display', serif;
+    color: #30212E;
+    font-size: clamp(30px, 4vw, 44px);
+    margin-bottom: 18px;
+  }
+  
+  .gallery-intro p {
+    max-width: 700px;
+    margin: auto;
+    color: #68445D;
+    line-height: 1.9;
+    font-size: 15px;
+  }
+  
+  /* COLLECTION SECTION */
+  .gallery-collection {
+    padding: 80px 6%;
+    background: linear-gradient(135deg, #68445D, #493246);
+  }
+  
+  .gallery-heading {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .gallery-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: #F2EAE2;
+    font-size: clamp(32px, 4vw, 46px);
+    margin-bottom: 12px;
+  }
+  
+  .gallery-heading p {
+    color: #D7C3B2;
+    letter-spacing: 1px;
+  }
+  
+  /* FILTER BUTTONS */
+  .gallery-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 45px;
+  }
+  
+  .gallery-filter {
+    border: 1px solid rgba(215, 195, 178, 0.55);
+    background: transparent;
+    color: #F2EAE2;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.35s ease;
+  }
+  
+  .gallery-filter:hover,
+  .gallery-filter.active {
+    background: #B99A83;
+    border-color: #B99A83;
+    color: #30212E;
+    transform: translateY(-3px);
+  }
+  
+  /* GALLERY GRID */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px 25px;
+    max-width: 1120px;
+    margin: auto;
+  }
+  
+  /* COMPACT CARD */
+  .gallery-card {
+    position: relative;
+    padding: 0;
+    border: none;
+    outline: none;
+    border-radius: 17px;
+    overflow: hidden;
+    background: #F2EAE2;
+    box-shadow: 0 10px 25px rgba(25, 12, 24, 0.18);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  
+  .gallery-card::before {
+    display: none;
+  }
+  
+  .gallery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 32px rgba(25, 12, 24, 0.3);
+  }
+  
+  /* IMAGE */
+  .gallery-card-image {
+    position: relative;
+    height: 285px;
+    overflow: hidden;
+    border-radius: 17px 17px 0 0;
+    background: #D7C3B2;
+  }
+  
+  .gallery-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s ease;
+  }
+  
+  .gallery-card:hover .gallery-card-image img {
+    transform: scale(1.08);
+  }
+  
+  .gallery-card-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(48, 33, 46, 0.5),
+      transparent 55%
+    );
+    pointer-events: none;
+  }
+  
+  /* NUMBER BADGE */
+  .gallery-card-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F2EAE2;
+    color: #30212E;
+    border: none;
+    border-radius: 50%;
+    font-size: 11px;
+    z-index: 3;
+    transition: 0.3s ease;
+  }
+  
+  .gallery-card:hover .gallery-card-number {
+    transform: scale(1.08);
+    background: #B99A83;
+  }
+  
+  /* IMAGE OVERLAY */
+  .gallery-image-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    z-index: 2;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+  
+  .gallery-card:hover .gallery-image-overlay {
+    opacity: 1;
+  }
+  
+  .gallery-image-overlay span {
+    color: #F2EAE2;
+    border: 1px solid #D7C3B2;
+    border-radius: 30px;
+    padding: 10px 22px;
+    letter-spacing: 2px;
+    font-size: 10px;
+  }
+  
+  /* CARD INFORMATION */
+  .gallery-card-info {
+    min-height: 100px;
+    padding: 17px 16px;
+    margin-top: 0;
+    border-radius: 0 0 17px 17px;
+    background: linear-gradient(135deg, #30212E, #493246);
+    color: #F2EAE2;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .gallery-card-info small {
+    color: #B99A83;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+  }
+  
+  .gallery-card-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+    padding-right: 35px;
+    color: #F2EAE2;
+  }
+  
+  .gallery-card-arrow {
+    position: absolute;
+    right: 15px;
+    bottom: 17px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #B99A83;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #B99A83;
+    transition: 0.35s ease;
+  }
+  
+  .gallery-card:hover .gallery-card-arrow {
+    background: #B99A83;
+    color: #30212E;
+    transform: rotate(45deg);
+  }
+  
+  /* QUOTE SECTION */
+  .gallery-quote {
+    padding: 75px 20px;
+    text-align: center;
+    background: linear-gradient(120deg, #E9DCD0, #F2EAE2);
+  }
+  
+  .gallery-quote h2 {
+    max-width: 850px;
+    margin: auto;
+    color: #30212E;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 4vw, 42px);
+    line-height: 1.5;
+    font-style: italic;
+  }
+  
+  .gallery-quote p {
+    margin-top: 20px;
+    color: #68445D;
+    letter-spacing: 3px;
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+  
+  /* =====================================
+     FINAL BANNER
+     MATCHES gallery-final-banner JSX
+  ===================================== */
+  
+  .gallery-final-banner {
+    min-height: 340px;
+    padding: 75px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(
+        circle at 85% 50%,
+        rgba(185,154,131,0.20),
+        transparent 30%
+      ),
+      linear-gradient(135deg, #68445D, #493246, #30212E);
+    color: #F2EAE2;
+    font-family: 'DM Sans', sans-serif;
+  }
+  
+  .gallery-final-banner > div:first-child {
+    position: relative;
+    z-index: 2;
+  }
+  
+  .gallery-final-banner .eyebrow {
+    display: inline-block;
+    color: #D7C3B2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+  }
+  
+  .gallery-final-banner h2 {
+    font-family: 'Playfair Display', serif;
+    color: #F2EAE2;
+    font-size: clamp(36px, 4.5vw, 55px);
+    line-height: 1.25;
+    font-weight: 500;
+    margin-bottom: 18px;
+  }
+  
+  .gallery-final-banner h2 span {
+    color: #D7C3B2;
+    font-style: italic;
+  }
+  
+  .gallery-final-banner p {
+    color: #E5D6DF;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+  
+  .gallery-contact-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #B99A83;
+    color: #30212E;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.35s ease;
+  }
+  
+  .gallery-contact-btn:hover {
+    background: #F2EAE2;
+    color: #30212E;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
+  
+  .gallery-final-symbol {
+    position: absolute;
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(160px, 22vw, 260px);
+    font-weight: 700;
+    line-height: 1;
+    color: rgba(242,234,226,0.09);
+    user-select: none;
+    pointer-events: none;
+  }
+  
+  /* ANIMATION */
+  @keyframes galleryFadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(25px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 992px) {
+    .gallery-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
+      max-width: 760px;
+    }
+  
+    .gallery-card-image {
+      height: 270px;
+    }
+  
+    .gallery-final-banner {
+      padding: 65px 7%;
+    }
+  
+    .gallery-final-symbol {
+      right: 5%;
+      font-size: 190px;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .gallery-collection {
+      padding: 60px 6%;
+    }
+  
+    .gallery-grid {
+      grid-template-columns: 1fr;
+      max-width: 360px;
+      gap: 25px;
+    }
+  
+    .gallery-card-image {
+      height: 280px;
+    }
+  
+    .gallery-filters {
+      gap: 9px;
+    }
+  
+    .gallery-filter {
+      padding: 9px 15px;
+      font-size: 10px;
+    }
+  
+    .gallery-intro,
+    .gallery-quote {
+      padding: 60px 20px;
+    }
+  
+    .gallery-final-banner {
+      min-height: 330px;
+      padding: 60px 7%;
+    }
+  
+    .gallery-final-banner h2 {
+      font-size: 36px;
+    }
+  
+    .gallery-final-banner p {
+      max-width: 280px;
+    }
+  
+    .gallery-final-symbol {
+      right: 2%;
+      font-size: 125px;
+      opacity: 0.7;
+    }
+  }
+  
